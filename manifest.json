@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "monte-carlo",
+      "name": "Monte Carlo Simulation",
+      "short_description": "Generate thousands of risk-neutral price paths and estimate option values by averaging discounted payoffs. Explore variance reduction and path-dependent exotics.",
+      "task": "pricing",
+      "subcategory": "numerical",
+      "tags": ["monte-carlo", "simulation", "path-dependent"],
+      "year_introduced": 1977,
+      "key_paper": "Boyle (1977)",
+      "complexity": "intermediate",
+      "use_cases": ["Exotic option pricing", "Path-dependent payoffs", "Convergence analysis"],
+      "related_models": ["black-scholes", "heston", "jump-diffusion"]
+    }
+  ]
+}
